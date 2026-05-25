@@ -8,7 +8,7 @@
 	],
 	"features": {
 		"ghcr.io/meaningful-ooo/devcontainer-features/homebrew:2": {},
-		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+		"ghcr.io/devcontainers/features/docker-in-docker:3": {}
 	},
 	"remoteUser": "vscode",
 	"customizations": {
